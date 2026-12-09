@@ -1,0 +1,24 @@
+{
+  "name": "Rozer",
+  "identifier": "com.rozer.apps",
+  "iconURL": "https://raw.githubusercontent.com/Rozer66/rozer-apps/main/icon.png",
+  "apps": [
+    {
+      "name": "روزر",
+      "bundleIdentifier": "com.rozer.phone",
+      "developerName": "Rozer",
+      "subtitle": "جد جوالك بالبلوتوث",
+      "localizedDescription": "تطبيق خاص: بيلاقي الجوال الضايع القريب بالبلوتوث وبيرنّه.",
+      "iconURL": "https://raw.githubusercontent.com/Rozer66/rozer-apps/main/icon.png",
+      "tintColor": "3C82DC",
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "حتى تلاقي جوالك القريب بالبلوتوث وترنّه"
+        }
+      }
+    }
+  ],
+  "news": []
+}
