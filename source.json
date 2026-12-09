@@ -15,7 +15,7 @@
         {
           "version": "0.2",
           "buildVersion": "2",
-          "date": "2026-12-09",
+          "date": "2026-12-09T09:52:00Z",
           "size": 58939,
           "downloadURL": "https://github.com/Rozer66/rozer-apps/releases/download/v0.2-2/RozerPhone.ipa",
           "minOSVersion": "16.0",
@@ -30,13 +30,18 @@
         }
       },
       "version": "0.2",
-      "versionDate": "2026-12-09",
+      "versionDate": "2026-12-09T09:52:00Z",
       "versionDescription": "نسخة 0.2",
       "downloadURL": "https://github.com/Rozer66/rozer-apps/releases/download/v0.2-2/RozerPhone.ipa",
       "size": 58939,
       "screenshotURLs": [],
-      "screenshots": [],
-      "category": "utilities"
+      "permissions": [
+        {
+          "type": "bluetooth",
+          "usageDescription": "حتى تلاقي جوالك القريب بالبلوتوث وترنّه"
+        }
+      ],
+      "beta": false
     }
   ],
   "news": [],
