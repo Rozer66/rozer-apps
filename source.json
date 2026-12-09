@@ -13,6 +13,16 @@
       "tintColor": "3C82DC",
       "versions": [
         {
+          "version": "0.18",
+          "buildVersion": "18",
+          "date": "2026-12-09T16:09:37Z",
+          "size": 498318,
+          "downloadURL": "https://github.com/Rozer66/rozer-apps/releases/download/v0.18-18/RozerPhone.ipa",
+          "minOSVersion": "16.0",
+          "maxOSVersion": "99.0",
+          "localizedDescription": "نسخة 0.18"
+        },
+        {
           "version": "0.17",
           "buildVersion": "17",
           "date": "2026-12-09T15:38:01Z",
@@ -179,11 +189,11 @@
           "NSBluetoothAlwaysUsageDescription": "حتى تلاقي جوالك القريب بالبلوتوث وترنّه"
         }
       },
-      "version": "0.17",
-      "versionDate": "2026-12-09T15:38:01Z",
-      "versionDescription": "نسخة 0.17",
-      "downloadURL": "https://github.com/Rozer66/rozer-apps/releases/download/v0.17-17/RozerPhone.ipa",
-      "size": 483605,
+      "version": "0.18",
+      "versionDate": "2026-12-09T16:09:37Z",
+      "versionDescription": "نسخة 0.18",
+      "downloadURL": "https://github.com/Rozer66/rozer-apps/releases/download/v0.18-18/RozerPhone.ipa",
+      "size": 498318,
       "screenshotURLs": [],
       "permissions": [
         {
