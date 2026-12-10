@@ -263,6 +263,16 @@
       "tintColor": "14A0A0",
       "versions": [
         {
+          "version": "0.8",
+          "buildVersion": "8",
+          "date": "2026-12-10T09:20:19Z",
+          "size": 1158939,
+          "downloadURL": "https://github.com/Rozer66/rozer-apps/releases/download/receipts-v0.8-8/RozerReceipts.ipa",
+          "minOSVersion": "18.0",
+          "maxOSVersion": "99.0",
+          "localizedDescription": "نسخة 0.8"
+        },
+        {
           "version": "0.7",
           "buildVersion": "7",
           "date": "2026-12-10T00:36:12Z",
@@ -333,11 +343,11 @@
           "localizedDescription": "نسخة 0.1"
         }
       ],
-      "version": "0.7",
-      "versionDate": "2026-12-10T00:36:12Z",
-      "versionDescription": "نسخة 0.7",
-      "downloadURL": "https://github.com/Rozer66/rozer-apps/releases/download/receipts-v0.7-7/RozerReceipts.ipa",
-      "size": 1075426
+      "version": "0.8",
+      "versionDate": "2026-12-10T09:20:19Z",
+      "versionDescription": "نسخة 0.8",
+      "downloadURL": "https://github.com/Rozer66/rozer-apps/releases/download/receipts-v0.8-8/RozerReceipts.ipa",
+      "size": 1158939
     }
   ],
   "news": [],
